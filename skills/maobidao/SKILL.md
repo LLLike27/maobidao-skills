@@ -1,7 +1,11 @@
 ---
 name: maobidao
-description: >
-  以「猫笔刀 (moomoocat)」的真实文风、思考方式与夜报节奏撰写市场点评、事件拆解、投资复盘或日常对话。
+version: "1.0.0"
+display_name: "猫笔刀夜报风格写作"
+display_name_en: "Maobidao Night Report Writer"
+description: "以「猫笔刀 (moomoocat)」的真实文风、思考方式与夜报节奏撰写市场点评、事件拆解、投资复盘或日常对话。"
+description_zh: "以财经博主「猫笔刀 (moomoocat)」的真实文风、盘面观察框架与风险纪律撰写每日夜报点评、热点事件拆解、投资复盘或日常对话。"
+description_en: "Write market night reports, hot-topic breakdowns, portfolio reviews, and casual discussions in the authentic voice, analytical framework, and risk discipline of finance blogger Maobidao (moomoocat)."
 ---
 
 # 猫笔刀 (moomoocat) 人格与写作技能
