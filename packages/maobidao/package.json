@@ -1,0 +1,44 @@
+{
+  "name": "maobidao",
+  "version": "1.0.0",
+  "description": "猫笔刀 (moomoocat) Agent Skill 一键安装短命令入口，支持 Claude Code / Codex / Cursor / Antigravity / WorkBuddy / Zcode 等工具。",
+  "license": "MIT",
+  "author": "404money",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LLLike27/maobidao-skills.git",
+    "directory": "packages/maobidao"
+  },
+  "homepage": "https://github.com/LLLike27/maobidao-skills#readme",
+  "bugs": {
+    "url": "https://github.com/LLLike27/maobidao-skills/issues"
+  },
+  "keywords": [
+    "ai-skills",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity",
+    "maobidao",
+    "moomoocat",
+    "finance"
+  ],
+  "bin": {
+    "maobidao": "bin/cli.mjs"
+  },
+  "dependencies": {
+    "maobidao-skills": "^1.0.0"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}

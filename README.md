@@ -23,11 +23,12 @@
 ### 方式 2：命令行一键安装（适合会开终端的同学）
 
 ```bash
-# 方式 A：通过 npm 包直接安装（自动识别本机已装的 Agent 全局目录）
-npx maobidao-skills
+# 方式 A：通过 npm 短命令直接安装（自动识别本机已装的 Agent 全局目录）
+npx maobidao
 
-# 或仅安装到当前项目 ./.agents/skills/maobidao
-npx maobidao-skills --project
+# 或使用完整包名 / 安装到当前项目 ./.agents/skills/maobidao
+npx maobidao-skills
+npx maobidao --project
 
 # 方式 B：通过通用 skills CLI 从 GitHub 安装
 npx skills add LLLike27/maobidao-skills --skill maobidao -g
@@ -188,6 +189,7 @@ python -m tests.test_agent
 ```text
 maobidao-skills/
 ├── bin/cli.mjs           # npx maobidao-skills 一键安装脚本
+├── packages/maobidao/    # npx maobidao 短命令入口包（透传调用 maobidao-skills）
 ├── skills/maobidao/      # 开放 Agent Skills 规范技能包（SKILL.md + references）
 ├── articles/             # 历史夜报与文章归档语料（66 篇 + metadata.json）
 ├── backend/              # FastAPI 后端、多模型适配与博查搜索工具
