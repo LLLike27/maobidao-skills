@@ -1,0 +1,41 @@
+{
+  "name": "maobidao-skills",
+  "version": "1.0.0",
+  "description": "猫笔刀 (moomoocat) 财经夜报风格与分析框架 Agent Skill，支持一键安装到 Claude Code / Codex / Cursor / Antigravity / WorkBuddy / Zcode 等工具。",
+  "license": "MIT",
+  "author": "404money",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LLLike27/maobidao-skills.git"
+  },
+  "homepage": "https://github.com/LLLike27/maobidao-skills#readme",
+  "bugs": {
+    "url": "https://github.com/LLLike27/maobidao-skills/issues"
+  },
+  "keywords": [
+    "ai-skills",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity",
+    "maobidao",
+    "moomoocat",
+    "finance"
+  ],
+  "bin": {
+    "maobidao-skills": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/maobidao/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
